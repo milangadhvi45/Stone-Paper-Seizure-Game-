@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#game{
+    font-size:35px;
+}
+#rock{
+    background-color: transparent;
+    font-size: 60px;
+    border: 2px solid whitesmoke ;
+    border-radius: 50px;
+}
+
+#paper{
+    background-color: transparent;
+    border: none;
+    font-size: 60px;
+    border: 2px solid whitesmoke ;
+    border-radius: 50px;
+}
+
+#secizor{
+    background-color: transparent;
+    border: none;
+    font-size: 60px;
+    border: 2px solid whitesmoke ;
+    border-radius: 50px;
+}
+
+.js-result{
+    font-size: 30px;
+}
+.js-moves{
+    font-size: 30px;
+}
+
+.js-score{
+    font-size: 20px;
+}
+
+#resetbtn,.autoplay{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: whitesmoke;
+    border: 2px solid white;
+    border-radius: 15px;
+}
